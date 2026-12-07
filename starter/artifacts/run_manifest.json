@@ -1,0 +1,45 @@
+{
+  "kind": "full",
+  "model": "qwen3.5-9b",
+  "tasks": [
+    "deep_merge",
+    "pages",
+    "ratelimit",
+    "resolver",
+    "retry",
+    "roman",
+    "split",
+    "table",
+    "ttlcache",
+    "units"
+  ],
+  "repeats": 3,
+  "fault_tasks": [
+    "roman",
+    "retry",
+    "units"
+  ],
+  "fault_repeats": 1,
+  "team_cfg": {},
+  "agent_kwargs": {
+    "max_steps": 30
+  },
+  "concurrency": 12,
+  "source_sha256": {
+    "pa4/__init__.py": "60cc20b48260b484d481d8a7b8417d0871fa1b62bb21811aa759f0ac8d046848",
+    "pa4/agent.py": "d5f30f5bfae3f8b4e61f7b3c027f3a4e2a37ed338e9cfbe3992ff543b590c314",
+    "pa4/context.py": "a0942493ba4c45cfe6633d46ebed980446402857ff58bbd48baaae039ec0b973",
+    "pa4/eval.py": "2f16e57d7e44f715209748ca4eec8a7677a238c20840f96be973e6e449f77cd0",
+    "pa4/experiments.py": "51eac5938013984e6f7b84243ed3b48b893395698e72346e8291dfb77591fc43",
+    "pa4/faults.py": "f4a3615763c4cf4e715603d66eae9ef53cb0ec90df4da4ef9da4f58ce97af25e",
+    "pa4/llm.py": "a457833659cc191128946ee85cc0cddc79e6ed09683eb58924ffb56f99da0dbf",
+    "pa4/mcp_bridge.py": "963ba3c6783ae30242446ce4a43669dbce143611a0c610d5f983cdb7e7a58d81",
+    "pa4/mcp_server.py": "2bd0f1433da4d8c538cf1b440c213717529bf2e9e44162af85569f21118a4eef",
+    "pa4/serve.py": "57cf80458281d2059e80f050728ad5be498d73e41a1cb34f6928e201d0d25867",
+    "pa4/tasks.py": "bcea87dbb78e9aa63da33deda39a60da1bfc29ca53fdd4b979f4a9d79de3232d",
+    "pa4/team.py": "6144a67612f41fc9268dd0e2921e1f76d25ce98292f429e5b3a891578556990a",
+    "pa4/tools.py": "0f5c0346efb8236746aade941e1f813ab0100784ff69cc82c18a78e7aaaf9d0a",
+    "pa4/trace.py": "b8a875518e529ed1b9020f09086472fff899f8415c43d47f93bc11a3a8e8c353",
+    "submission_adapter.py": "5d93a7fe74fa05ae9d879e48584d445cfd533337f6d73cbbfde28ae26ccb0672"
+  }
+}

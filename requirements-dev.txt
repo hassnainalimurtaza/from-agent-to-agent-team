@@ -1,0 +1,4 @@
+-r starter/requirements.txt
+# Optional figure/report regeneration; not needed to inspect existing results.
+matplotlib>=3.8
+Markdown>=3.5

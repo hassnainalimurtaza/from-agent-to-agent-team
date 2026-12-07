@@ -1,0 +1,22 @@
+{
+  "stages": {
+    "core": [
+      "solo",
+      "team",
+      "solo_matched"
+    ],
+    "ablations": [
+      "solo_mcp",
+      "solo_naive_tools",
+      "solo_noverify"
+    ],
+    "faults": [
+      "team_deceptive",
+      "team_deceptive_trust",
+      "team_inject_open",
+      "team_inject_gated",
+      "team_inject_lp"
+    ]
+  },
+  "current_stage": "faults"
+}

@@ -1,0 +1,15 @@
+{
+  "verified_client_date": "2026-12-07",
+  "full_jobs": 195,
+  "full_transcripts": 195,
+  "team_transcripts": 45,
+  "unsolved_team_transcripts": 7,
+  "worksheet_rows": 20,
+  "model_assigned_mast_labels": 0,
+  "roll_number": "25280069",
+  "source_hashes_match": true,
+  "summary_recomputed_matches": true,
+  "report_draft_pages": 6,
+  "finalization_guard": "correctly stopped on unfinished student audit",
+  "final_zip_created": false
+}
